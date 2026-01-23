@@ -18,4 +18,8 @@ dependencies = [
     "assemblyai>=0.48.4",
     "pypdf2>=3.0.1",
     "python-docx>=1.2.0",
+    "psycopg2-binary>=2.9.11",
+    "dj-database-url>=3.1.0",
+    "gunicorn>=24.0.0",
+    "uvicorn>=0.40.0",
 ]
